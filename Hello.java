@@ -1,6 +1,6 @@
 /*
  * Name: Hello Program
- * Purpose: get purchase amount and print sales tax in display window
+ * Purpose: Get purchase amount and print sales tax in display window
  * Programmer: AKurcan
  * Date: 25AUG2025
  */
